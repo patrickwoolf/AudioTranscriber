@@ -1,0 +1,7 @@
+{
+  "name": "AudioTranscriber Pro",
+  "description": "A professional tool for transcribing audio (Chinese/English) to text with a built-in SRT editor and exporter.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
